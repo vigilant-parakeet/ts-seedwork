@@ -45,8 +45,10 @@ jobs:
 
       - name: Compute version and tag
         id: pre
+        env:
+          PREID: ${{ inputs.preid }}
         run: |
-          TAG=$(echo "${{ inputs.preid }}" | tr '[:upper:]' '[:lower:]' | sed 's/[^a-z0-9-]/-/g;s/^-//;s/-$//')
+          TAG=$(echo "$PREID" | tr '[:upper:]' '[:lower:]' | sed 's/[^a-z0-9-]/-/g;s/^-//;s/-$//')
           BASE=$(node -p "require('./package.json').version" | sed 's/-.*//')
           VERSION="${BASE}-${TAG}.${GITHUB_RUN_NUMBER}.${GITHUB_RUN_ATTEMPT}"
           npm version "${VERSION}" --no-git-tag-version

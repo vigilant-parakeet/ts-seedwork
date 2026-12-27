@@ -94,7 +94,8 @@ jobs:
           exit 1
 
   required:
-    name: Required checks
+    # A skipped job counts as passed, so on a draft it can't carry the required name.
+    name: ${{ github.event.pull_request.draft && 'Required checks (draft)' || 'Required checks' }}
     if: ${{ always() && !github.event.pull_request.draft }}
     needs: [quality, pr-title, api-diff]
     runs-on: ubuntu-24.04
