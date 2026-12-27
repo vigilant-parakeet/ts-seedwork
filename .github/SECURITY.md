@@ -12,14 +12,14 @@ Only the latest published version receives security fixes. Update to the latest 
 
 This library is a set of TypeScript base classes and interfaces with no runtime I/O and no built-in network access. The attack surface is limited to:
 
-- Dependencies introduced via `npm install @aseguragonzalez/ts-seedwork`
+- Dependencies introduced via `npm install @vigilant-parakeet/ts-seedwork`
 - Any infrastructure implementations built by consumers using the provided ports
 
 ## Reporting a vulnerability
 
 **Do not open a public GitHub issue for security vulnerabilities.**
 
-Report them via [GitHub private vulnerability reporting](https://github.com/aseguragonzalez/ts-seedwork/security/advisories/new). This keeps the details private until a fix is available.
+Report them via [GitHub private vulnerability reporting](https://github.com/vigilant-parakeet/ts-seedwork/security/advisories/new). This keeps the details private until a fix is available.
 
 Include in your report:
 

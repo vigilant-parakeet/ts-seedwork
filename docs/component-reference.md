@@ -1,6 +1,6 @@
 # Component Reference
 
-Everything below is exported from the package root (`@aseguragonzalez/ts-seedwork`), except the in-memory test doubles in [Testing](#testing), which come from `@aseguragonzalez/ts-seedwork/testing`.
+Everything below is exported from the package root (`@vigilant-parakeet/ts-seedwork`), except the in-memory test doubles in [Testing](#testing), which come from `@vigilant-parakeet/ts-seedwork/testing`.
 
 ---
 
@@ -429,7 +429,7 @@ Declaring `.withDomainEventCoordination()` before `.withTransaction()` reverses 
 
 ## Testing
 
-Exported from `@aseguragonzalez/ts-seedwork/testing`. Each double implements the port it replaces plus an exported spy interface (the type to declare a test variable with); every spy interface has `reset()`.
+Exported from `@vigilant-parakeet/ts-seedwork/testing`. Each double implements the port it replaces plus an exported spy interface (the type to declare a test variable with); every spy interface has `reset()`.
 
 | Class                                      | Spy interface (extends the port)                                           | Members beyond the port                                                                                          |
 | ------------------------------------------ | -------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- |

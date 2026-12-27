@@ -3,9 +3,9 @@
   "version": "0.1.2",
   "description": "Points Claude to the ts-seedwork guides and example shipped in node_modules when it adds commands, queries, events, tasks or repositories",
   "author": {
-    "name": "aseguragonzalez"
+    "name": "vigilant-parakeet"
   },
-  "homepage": "https://github.com/aseguragonzalez/ts-seedwork",
-  "repository": "https://github.com/aseguragonzalez/ts-seedwork",
+  "homepage": "https://github.com/vigilant-parakeet/ts-seedwork",
+  "repository": "https://github.com/vigilant-parakeet/ts-seedwork",
   "license": "MIT"
 }

@@ -1,4 +1,4 @@
-import { Query, ValidationErrors } from '@aseguragonzalez/ts-seedwork';
+import { Query, ValidationErrors } from '@vigilant-parakeet/ts-seedwork';
 
 export class GetBalanceQuery extends Query {
   constructor(public readonly accountId: string) {

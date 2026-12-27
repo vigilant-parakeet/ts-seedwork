@@ -45,8 +45,10 @@ jobs:
 
       - name: Compute version and tag
         id: pre
+        env:
+          PREID: ${{ inputs.preid }}
         run: |
-          TAG=$(echo "${{ inputs.preid }}" | tr '[:upper:]' '[:lower:]' | sed 's/[^a-z0-9-]/-/g;s/^-//;s/-$//')
+          TAG=$(echo "$PREID" | tr '[:upper:]' '[:lower:]' | sed 's/[^a-z0-9-]/-/g;s/^-//;s/-$//')
           BASE=$(node -p "require('./package.json').version" | sed 's/-.*//')
           VERSION="${BASE}-${TAG}.${GITHUB_RUN_NUMBER}.${GITHUB_RUN_ATTEMPT}"
           npm version "${VERSION}" --no-git-tag-version
@@ -56,7 +58,7 @@ jobs:
       - name: Publish to npm
         run: |
           npm config delete //registry.npmjs.org/:_authToken
-          if npm view "@aseguragonzalez/ts-seedwork@${{ steps.pre.outputs.version }}" > /dev/null 2>&1; then
+          if npm view "@vigilant-parakeet/ts-seedwork@${{ steps.pre.outputs.version }}" > /dev/null 2>&1; then
             echo "Version already published to npm, skipping."
           else
             npm publish --provenance --tag ${{ steps.pre.outputs.tag }}
@@ -68,9 +70,9 @@ jobs:
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "Install by version:" >> $GITHUB_STEP_SUMMARY
           echo '```' >> $GITHUB_STEP_SUMMARY
-          echo "npm install @aseguragonzalez/ts-seedwork@${{ steps.pre.outputs.version }}" >> $GITHUB_STEP_SUMMARY
+          echo "npm install @vigilant-parakeet/ts-seedwork@${{ steps.pre.outputs.version }}" >> $GITHUB_STEP_SUMMARY
           echo '```' >> $GITHUB_STEP_SUMMARY
           echo "Install by tag (always points to the latest publish for this identifier):" >> $GITHUB_STEP_SUMMARY
           echo '```' >> $GITHUB_STEP_SUMMARY
-          echo "npm install @aseguragonzalez/ts-seedwork@${{ steps.pre.outputs.tag }}" >> $GITHUB_STEP_SUMMARY
+          echo "npm install @vigilant-parakeet/ts-seedwork@${{ steps.pre.outputs.tag }}" >> $GITHUB_STEP_SUMMARY
           echo '```' >> $GITHUB_STEP_SUMMARY

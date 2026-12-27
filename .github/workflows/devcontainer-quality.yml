@@ -27,7 +27,7 @@ jobs:
       - name: Run quality gate inside devcontainer
         uses: devcontainers/ci@513af61f4de4f75d37e4438f184ba4358f0fc1ca # v0.3
         with:
-          cacheFrom: ghcr.io/aseguragonzalez/ts-seedwork-devcontainer
+          cacheFrom: ghcr.io/vigilant-parakeet/ts-seedwork-devcontainer
           push: never
           runCmd: |
             npm ci

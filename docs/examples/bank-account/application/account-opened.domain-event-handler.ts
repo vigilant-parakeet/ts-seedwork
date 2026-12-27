@@ -1,4 +1,4 @@
-import { DomainEventHandler, IntegrationEventPublisher, TaskScheduler } from '@aseguragonzalez/ts-seedwork';
+import { DomainEventHandler, IntegrationEventPublisher, TaskScheduler } from '@vigilant-parakeet/ts-seedwork';
 
 import { AccountOpened } from '../domain/events/account-opened.js';
 import { AccountOpenedIntegrationEvent } from './account-opened.integration-event.js';

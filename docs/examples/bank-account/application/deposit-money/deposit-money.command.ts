@@ -1,4 +1,4 @@
-import { Command, ValidationErrorDetail, ValidationErrors } from '@aseguragonzalez/ts-seedwork';
+import { Command, ValidationErrorDetail, ValidationErrors } from '@vigilant-parakeet/ts-seedwork';
 
 export class DepositMoneyCommand extends Command {
   constructor(

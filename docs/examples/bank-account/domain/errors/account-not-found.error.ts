@@ -1,4 +1,4 @@
-import { DomainError } from '@aseguragonzalez/ts-seedwork';
+import { DomainError } from '@vigilant-parakeet/ts-seedwork';
 
 export class AccountNotFoundError extends DomainError {
   constructor(accountId: string) {

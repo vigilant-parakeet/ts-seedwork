@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-`@aseguragonzalez/ts-seedwork`: DDD/CQRS building blocks published to npm. Every export is a public contract for the
+`@vigilant-parakeet/ts-seedwork`: DDD/CQRS building blocks published to npm. Every export is a public contract for the
 projects that depend on it.
 
 ## Environment and checks
@@ -25,8 +25,8 @@ implementation. The `claude-plugin/` skill indexes them for consuming projects. 
 
 ## Releases
 
-semantic-release publishes on every push to `main` and commits the version and `CHANGELOG.md` itself; don't edit them.
-`main` only squash-merges, so the pull request title is the commit semantic-release reads. Pick its type by what
+release-please keeps a release pull request with the version and `CHANGELOG.md`; don't edit them. Merging it publishes to
+npm. `main` only squash-merges, so the pull request title is the commit release-please reads. Pick its type by what
 reaches npm (`package.json` `files`):
 
 - `fix:` / `feat:`: `src/` behaviour changed.
@@ -34,8 +34,7 @@ reaches npm (`package.json` `files`):
 - `docs:`: `README.md`, `CLAUDE.md`, or `docs/` files the package doesn't ship (such as `docs/.vitepress/`).
   `README.md` ships too, but the plugin skill doesn't read it and a README-only change goes out with the next release.
 - `chore:` for `.claude/` and `claude-plugin/` (not shipped); `ci:`, `test:`, `refactor:` don't release either.
-  `perf:` releases a patch.
-- `fix(deps)`, `fix(deps-dev)`, `perf(deps)` and `perf(deps-dev)` don't release (`.releaserc.json`).
+- Dependency updates take `chore(deps)`, which doesn't release: the package has no runtime dependencies.
 
 The "API surface check" job diffs `dist/*.d.ts` against `main` and reads the branch's commit messages
 (`git log origin/main..HEAD`), not the title: an added export needs a `feat:` commit; a removed export or changed

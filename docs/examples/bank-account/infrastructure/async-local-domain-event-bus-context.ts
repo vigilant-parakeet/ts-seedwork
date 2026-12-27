@@ -1,6 +1,6 @@
 import { AsyncLocalStorage } from 'node:async_hooks';
 
-import { DomainEvent, DomainEventBusContext } from '@aseguragonzalez/ts-seedwork';
+import { DomainEvent, DomainEventBusContext } from '@vigilant-parakeet/ts-seedwork';
 
 /**
  * Reference implementation of `DomainEventBusContext` backed by `node:async_hooks`

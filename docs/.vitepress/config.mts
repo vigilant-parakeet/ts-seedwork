@@ -41,7 +41,7 @@ export default withMermaid({
       { text: 'Component Reference', link: '/component-reference' },
     ],
 
-    socialLinks: [{ icon: 'github', link: 'https://github.com/aseguragonzalez/ts-seedwork' }],
+    socialLinks: [{ icon: 'github', link: 'https://github.com/vigilant-parakeet/ts-seedwork' }],
 
     footer: {
       message: 'Released under the MIT License.',

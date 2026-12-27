@@ -4,7 +4,7 @@ import {
   DomainEventPublishingRepository,
   RegistryCommandBus,
   ValidationErrors,
-} from '@aseguragonzalez/ts-seedwork';
+} from '@vigilant-parakeet/ts-seedwork';
 
 import { DepositMoneyCommand } from '../application/deposit-money/deposit-money.command.js';
 import { DepositMoneyHandler } from '../application/deposit-money/deposit-money.handler.js';

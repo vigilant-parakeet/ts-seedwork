@@ -2,34 +2,5 @@
   // $schema provides code completion hints to IDEs.
   "$schema": "https://github.com/IBM/audit-ci/raw/main/docs/schema.json",
   "high": true,
-  "allowlist": [
-    // Every advisory of the tar bundled inside npm, which @semantic-release/npm requires: a bundled dependency
-    // can't be overridden, and no npm release bundles a fixed tar (tar 8) yet, the latest included. It only
-    // runs at release time, never in the published library. A tar anywhere else in the tree is still audited.
-    // audit-ci reports the path both with and without a trailing ">". Remove once npm bundles a fixed tar.
-    {
-      "*|*>@semantic-release/npm>npm>tar": {
-        "active": true,
-        "notes": "tar 7.x bundled in npm (via @semantic-release/npm); every fix is in tar 8, which no npm release bundles yet. Release-time tooling only.",
-        "expiry": "2027-03-04",
-      },
-    },
-    {
-      "*|*>@semantic-release/npm>npm>tar>": {
-        "active": true,
-        "notes": "tar 7.x bundled in npm (via @semantic-release/npm); every fix is in tar 8, which no npm release bundles yet. Release-time tooling only.",
-        "expiry": "2027-03-04",
-      },
-    },
-    // promzard GHSA-fc4x-77cm-c82f (code injection through `npm init` context property names), bundled inside npm
-    // via init-package-json: no promzard release fixes it (<= 4.0.0, the latest), and a bundled dependency can't be
-    // overridden. semantic-release never runs `npm init`. Remove once npm bundles a promzard newer than 4.0.0.
-    {
-      "GHSA-fc4x-77cm-c82f|*>@semantic-release/npm>npm>init-package-json>promzard": {
-        "active": true,
-        "notes": "promzard bundled in npm (via @semantic-release/npm); no fixed release. Release-time tooling only, never runs npm init.",
-        "expiry": "2027-03-22",
-      },
-    },
-  ],
+  "allowlist": [],
 }

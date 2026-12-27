@@ -1,4 +1,4 @@
-import { ValueObject } from '@aseguragonzalez/ts-seedwork';
+import { ValueObject } from '@vigilant-parakeet/ts-seedwork';
 
 import { CurrencyMismatchError } from './errors/currency-mismatch.error.js';
 import { InvalidAmountError } from './errors/invalid-amount.error.js';

@@ -1,6 +1,6 @@
 ---
 name: ts-seedwork-architecture
-description: Use when writing or changing code in a TypeScript project that depends on @aseguragonzalez/ts-seedwork, or when starting a new product on that stack (DDD, CQRS, hexagonal) - adding a command, query, domain event, integration event, background task, outbox, repository or unit of work, wiring the composition root, or writing their tests. Tells you which of the package's shipped guides and example files to read for the task.
+description: Use when writing or changing code in a TypeScript project that depends on @vigilant-parakeet/ts-seedwork, or when starting a new product on that stack (DDD, CQRS, hexagonal) - adding a command, query, domain event, integration event, background task, outbox, repository or unit of work, wiring the composition root, or writing their tests. Tells you which of the package's shipped guides and example files to read for the task.
 ---
 
 # ts-seedwork architecture
@@ -9,7 +9,7 @@ The package ships its guides and a complete, tested example next to its code. Re
 from memory: they match the installed version.
 
 ```
-node_modules/@aseguragonzalez/ts-seedwork/docs/
+node_modules/@vigilant-parakeet/ts-seedwork/docs/
   best-practices.md        design rules: layers, aggregates, CQRS, domain vs integration events vs tasks
   coding-standards.md      how each building block is written, naming, file suffixes
   component-reference.md   every export with its signature, plus the /testing doubles
@@ -19,7 +19,7 @@ node_modules/@aseguragonzalez/ts-seedwork/docs/
 ```
 
 If `docs/` is missing there, the installed version predates shipped docs: read them at
-https://github.com/aseguragonzalez/ts-seedwork/tree/main/docs, or suggest upgrading the package.
+https://github.com/vigilant-parakeet/ts-seedwork/tree/main/docs, or suggest upgrading the package.
 
 When the repository has no code of its own yet, take `examples/bank-account/` as the structural reference: its folder
 layout, file suffixes, one folder per use case under `application/`, and a composition root outside the layers. When

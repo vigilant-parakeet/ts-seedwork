@@ -5,7 +5,7 @@ import {
   RegistryCommandBus,
   RegistryQueryBus,
   ValidationErrors,
-} from '@aseguragonzalez/ts-seedwork';
+} from '@vigilant-parakeet/ts-seedwork';
 
 import { GetBalanceHandler } from '../application/get-balance/get-balance.handler.js';
 import { GetBalanceQuery } from '../application/get-balance/get-balance.query.js';

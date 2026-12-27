@@ -1,4 +1,4 @@
-# Contributing to @aseguragonzalez/ts-seedwork
+# Contributing to @vigilant-parakeet/ts-seedwork
 
 Thanks for your interest in contributing. This guide covers everything you need to get started, from setting up your environment to submitting a pull request.
 
@@ -27,7 +27,7 @@ Thanks for your interest in contributing. This guide covers everything you need 
 ## Development environment
 
 ```bash
-git clone https://github.com/aseguragonzalez/ts-seedwork.git
+git clone https://github.com/vigilant-parakeet/ts-seedwork.git
 cd ts-seedwork
 devcontainer up --workspace-folder .
 ```
@@ -204,10 +204,10 @@ Install the pre-release in another project:
 
 ```bash
 # by tag — always points to the latest publish from this PR
-npm install @aseguragonzalez/ts-seedwork@pr-42
+npm install @vigilant-parakeet/ts-seedwork@pr-42
 
 # by exact version — shown in the Job Summary
-npm install @aseguragonzalez/ts-seedwork@0.0.0-pr-42.7
+npm install @vigilant-parakeet/ts-seedwork@0.0.0-pr-42.7
 ```
 
 The dist-tag is removed automatically when the PR is closed or merged.
@@ -216,9 +216,9 @@ The dist-tag is removed automatically when the PR is closed or merged.
 
 ## Reporting issues
 
-- **Bugs** — use the [bug report template](https://github.com/aseguragonzalez/ts-seedwork/issues/new?template=bug_report.yml).
-- **Feature requests** — use the [feature request template](https://github.com/aseguragonzalez/ts-seedwork/issues/new?template=feature_request.yml).
-- **Questions** — use [GitHub Discussions](https://github.com/aseguragonzalez/ts-seedwork/discussions).
+- **Bugs** — use the [bug report template](https://github.com/vigilant-parakeet/ts-seedwork/issues/new?template=bug_report.yml).
+- **Feature requests** — use the [feature request template](https://github.com/vigilant-parakeet/ts-seedwork/issues/new?template=feature_request.yml).
+- **Questions** — use [GitHub Discussions](https://github.com/vigilant-parakeet/ts-seedwork/discussions).
 - **Security vulnerabilities** — see [SECURITY.md](SECURITY.md). Do not open a public issue.
 
 ---

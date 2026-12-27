@@ -1,5 +1,5 @@
 name: Bug report
-description: Report a bug in @aseguragonzalez/ts-seedwork
+description: Report a bug in @vigilant-parakeet/ts-seedwork
 title: '[Bug]: '
 labels: ['bug', 'needs-triage']
 body:

@@ -1,12 +1,4 @@
 import {
-  DeferredDomainEventBusSpy,
-  InMemoryIntegrationEventOutboxRepository,
-  InMemoryIntegrationEventPublisher,
-  InMemoryRepository,
-  InMemoryTaskOutboxRepository,
-  InMemoryTaskScheduler,
-} from '@aseguragonzalez/ts-seedwork/testing';
-import {
   AggregateRoot,
   BaseBackgroundTask,
   BaseDomainEvent,
@@ -27,6 +19,14 @@ import {
   ValidationErrors,
   ValueObject,
 } from '@src';
+import {
+  DeferredDomainEventBusSpy,
+  InMemoryIntegrationEventOutboxRepository,
+  InMemoryIntegrationEventPublisher,
+  InMemoryRepository,
+  InMemoryTaskOutboxRepository,
+  InMemoryTaskScheduler,
+} from '@vigilant-parakeet/ts-seedwork/testing';
 
 describe('main barrel exports all production classes', () => {
   it('exports all public API classes', () => {

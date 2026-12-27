@@ -1,6 +1,6 @@
 # GitHub Copilot Instructions
 
-This is `@aseguragonzalez/ts-seedwork` — a zero-dependency DDD/CQRS seedwork library for TypeScript/Node. It provides base classes and interfaces for domain, application, and infrastructure layers. Published to npm.
+This is `@vigilant-parakeet/ts-seedwork` — a zero-dependency DDD/CQRS seedwork library for TypeScript/Node. It provides base classes and interfaces for domain, application, and infrastructure layers. Published to npm.
 
 ---
 
@@ -134,7 +134,7 @@ npx jest tests/domain/aggregate-root.spec.ts     # single file
 | ESLint              | 10.x    | Linting. Flat config in `eslint.config.js`.           |
 | Prettier            | 3.x     | Formatting.                                           |
 | Husky + lint-staged | —       | Pre-commit: lint + format staged files.               |
-| semantic-release    | —       | Automated versioning and changelog on `main`.         |
+| release-please      | —       | Release pull request with the version and changelog.  |
 | commitlint          | —       | Conventional Commits enforcement (local, pre-commit). |
 
 Full quality gate:
@@ -147,11 +147,11 @@ npm run lint && npm run format:check && npm run type:check && npm run test:cover
 
 ## Release and versioning
 
-**Never edit `package.json` version manually.** semantic-release manages it automatically on push to `main`.
+**Never edit `package.json` version manually.** release-please does it in its release pull request.
 
 ### PR title is the version signal
 
-This repository uses **squash merge**. The PR title becomes the single commit on `main`. semantic-release reads it to calculate the version bump:
+This repository uses **squash merge**. The PR title becomes the single commit on `main`. release-please reads it to calculate the version bump:
 
 | PR title type                        | Version bump |
 | ------------------------------------ | ------------ |
@@ -183,5 +183,5 @@ The CI diffs `dist/*.d.ts` against `main`. If the public API changed, the PR tit
 To publish a testable build for integration testing: GitHub Actions → **Pre-release** → Run workflow → select branch → enter `pr-{number}` (e.g. `pr-42`). The dist-tag is cleaned up automatically when the PR closes.
 
 ```bash
-npm install @aseguragonzalez/ts-seedwork@pr-42
+npm install @vigilant-parakeet/ts-seedwork@pr-42
 ```

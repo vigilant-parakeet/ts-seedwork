@@ -74,14 +74,13 @@ been assessed as not applicable to how this project actually uses the affected c
 
 **When to use it over the alternatives:** reach for an allowlist entry only when neither an
 `overrides` entry nor a dependency bump can resolve the advisory (e.g. it's bundled inside a
-transitive dependency's own `bundleDependencies`, unreachable via top-level `overrides`) — see the
-`GHSA-mh99-v99m-4gvg` entry in `audit-ci.jsonc` for a concrete example. Every entry must include an
+transitive dependency's own `bundleDependencies`, unreachable via top-level `overrides`). Every entry must include an
 inline comment justifying why it's safe to accept and an `expiry` date forcing periodic review.
 
 An entry may name a dependency path instead of a GHSA id (`"*|<parent>>...><package>"`, `*` standing for any
 advisory) when every advisory of one bundled copy shares the same justification, so each new advisory against it
-doesn't break `main` again. Keep the path as narrow as the case: the tar bundled inside npm, under
-`@semantic-release/npm`, is the example. A copy of the same package anywhere else in the tree is still audited.
+doesn't break `main` again. Keep the path as narrow as the case, so a copy of the same package anywhere
+else in the tree is still audited.
 
 **File(s) involved:** the `allowlist` array in `audit-ci.jsonc`.
 

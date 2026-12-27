@@ -1,4 +1,4 @@
-import { TaskHandler } from '@aseguragonzalez/ts-seedwork';
+import { TaskHandler } from '@vigilant-parakeet/ts-seedwork';
 
 import { SendWelcomeEmailTask } from './send-welcome-email.task.js';
 
