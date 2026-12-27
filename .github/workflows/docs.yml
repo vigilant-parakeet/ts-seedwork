@@ -1,6 +1,6 @@
 name: Docs
 
-# Triggered automatically on every release tag (e.g. v1.2.0 pushed by semantic-release).
+# Triggered automatically on every release tag (e.g. v1.2.0 tagged by release-please).
 # Run manually for the initial deploy or to re-publish a specific version.
 #
 # Prerequisites:

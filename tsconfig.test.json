@@ -5,8 +5,8 @@
     "paths": {
       "@src": ["src/index.js"],
       "@src/*": ["src/*.js"],
-      "@aseguragonzalez/ts-seedwork": ["src/index.js"],
-      "@aseguragonzalez/ts-seedwork/testing": ["src/testing/index.js"]
+      "@vigilant-parakeet/ts-seedwork": ["src/index.js"],
+      "@vigilant-parakeet/ts-seedwork/testing": ["src/testing/index.js"]
     },
     "types": ["jest", "node"]
   },

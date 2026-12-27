@@ -1,10 +1,10 @@
-# @aseguragonzalez/ts-seedwork
+# @vigilant-parakeet/ts-seedwork
 
-[![CI](https://github.com/aseguragonzalez/ts-seedwork/actions/workflows/ci.yml/badge.svg)](https://github.com/aseguragonzalez/ts-seedwork/actions/workflows/ci.yml)
-[![codecov](https://codecov.io/gh/aseguragonzalez/ts-seedwork/branch/main/graph/badge.svg)](https://codecov.io/gh/aseguragonzalez/ts-seedwork)
-[![npm version](https://img.shields.io/npm/v/@aseguragonzalez/ts-seedwork.svg)](https://www.npmjs.com/package/@aseguragonzalez/ts-seedwork)
+[![CI](https://github.com/vigilant-parakeet/ts-seedwork/actions/workflows/ci.yml/badge.svg)](https://github.com/vigilant-parakeet/ts-seedwork/actions/workflows/ci.yml)
+[![codecov](https://codecov.io/gh/vigilant-parakeet/ts-seedwork/branch/main/graph/badge.svg)](https://codecov.io/gh/vigilant-parakeet/ts-seedwork)
+[![npm version](https://img.shields.io/npm/v/@vigilant-parakeet/ts-seedwork.svg)](https://www.npmjs.com/package/@vigilant-parakeet/ts-seedwork)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Node.js >=22](https://img.shields.io/node/v/%40aseguragonzalez%2Fts-seedwork)](https://nodejs.org/)
+[![Node.js >=22](https://img.shields.io/node/v/%40vigilant-parakeet%2Fts-seedwork)](https://nodejs.org/)
 
 DDD and CQRS building blocks for TypeScript/Node applications.
 
@@ -21,7 +21,7 @@ Provides base classes and interfaces for the domain, application, and infrastruc
 ### From npm
 
 ```bash
-npm install @aseguragonzalez/ts-seedwork
+npm install @vigilant-parakeet/ts-seedwork
 ```
 
 ### Pre-release versions
@@ -29,16 +29,16 @@ npm install @aseguragonzalez/ts-seedwork
 Pre-release builds are published from pull request branches for integration testing. Install by tag:
 
 ```bash
-npm install @aseguragonzalez/ts-seedwork@pr-42
+npm install @vigilant-parakeet/ts-seedwork@pr-42
 ```
 
 Or by exact version (shown in the workflow's Job Summary after publishing):
 
 ```bash
-npm install @aseguragonzalez/ts-seedwork@0.0.0-pr-42.7
+npm install @vigilant-parakeet/ts-seedwork@0.0.0-pr-42.7
 ```
 
-Pre-release dist-tags are removed automatically when the pull request closes. See [CONTRIBUTING.md](https://github.com/aseguragonzalez/ts-seedwork/blob/main/.github/CONTRIBUTING.md) for how to publish one.
+Pre-release dist-tags are removed automatically when the pull request closes. See [CONTRIBUTING.md](https://github.com/vigilant-parakeet/ts-seedwork/blob/main/.github/CONTRIBUTING.md) for how to publish one.
 
 ## How to use
 
@@ -48,7 +48,7 @@ The [Component Reference](docs/component-reference.md) covers every class and in
 
 ## Claude Code plugin
 
-This repository is also a Claude Code plugin marketplace. Its `ts-seedwork` plugin adds a skill that tells Claude which of the guides and example files shipped in `node_modules/@aseguragonzalez/ts-seedwork/docs` to read when it adds a command, query, event, task or repository, including in a repository with no code yet.
+This repository is also a Claude Code plugin marketplace. Its `ts-seedwork` plugin adds a skill that tells Claude which of the guides and example files shipped in `node_modules/@vigilant-parakeet/ts-seedwork/docs` to read when it adds a command, query, event, task or repository, including in a repository with no code yet.
 
 A product repository declares it in its committed `.claude/settings.json`:
 
@@ -56,7 +56,7 @@ A product repository declares it in its committed `.claude/settings.json`:
 {
   "extraKnownMarketplaces": {
     "ts-seedwork": {
-      "source": { "source": "github", "repo": "aseguragonzalez/ts-seedwork" }
+      "source": { "source": "github", "repo": "vigilant-parakeet/ts-seedwork" }
     }
   },
   "enabledPlugins": {
@@ -75,13 +75,13 @@ The skill reads the docs from the installed package, so they match the version t
 
 ## What's included
 
-| Layer                                                | Components                                                                                                                                                                                                                                                                                                                                                                                                    |
-| ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Shared**                                           | `Logger`                                                                                                                                                                                                                                                                                                                                                                                                      |
-| **Domain**                                           | `Entity`, `AggregateRoot`, `ValueObject`, `BaseDomainEvent`, `Repository`, `UnitOfWork`, `DomainError`                                                                                                                                                                                                                                                                                                        |
-| **Application**                                      | `Command`/`CommandBus`/`CommandHandler`, `Query`/`QueryBus`/`QueryHandler`, `Result`, `Maybe`, `ValidationErrors`, `DomainEventBusPublisher`/`DomainEventBusSubscriber`/`DomainEventBus`, `DomainEventBusContext`, `DomainEventHandler`, `IntegrationEvent`/`BaseIntegrationEvent`/`IntegrationEventHandler`/`IntegrationEventPublisher`, `BackgroundTask`/`BaseBackgroundTask`/`TaskScheduler`/`TaskHandler` |
-| **Infrastructure**                                   | `RegistryCommandBus`, `RegistryQueryBus`, `TransactionalCommandBus`, `DomainEventCoordinatorCommandBus`, `DeferredDomainEventBus`, `DomainEventPublishingRepository`, `CommandBusBuilder`, `QueryBusBuilder`, `OutboxIntegrationEventPublisher`, `OutboxTaskScheduler`                                                                                                                                        |
-| **Testing** (`@aseguragonzalez/ts-seedwork/testing`) | `InMemoryRepository`, `DeferredDomainEventBusSpy`, `InMemoryIntegrationEventPublisher`, `InMemoryTaskScheduler`, `InMemoryIntegrationEventOutboxRepository`, `InMemoryTaskOutboxRepository`                                                                                                                                                                                                                   |
+| Layer                                                  | Components                                                                                                                                                                                                                                                                                                                                                                                                    |
+| ------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Shared**                                             | `Logger`                                                                                                                                                                                                                                                                                                                                                                                                      |
+| **Domain**                                             | `Entity`, `AggregateRoot`, `ValueObject`, `BaseDomainEvent`, `Repository`, `UnitOfWork`, `DomainError`                                                                                                                                                                                                                                                                                                        |
+| **Application**                                        | `Command`/`CommandBus`/`CommandHandler`, `Query`/`QueryBus`/`QueryHandler`, `Result`, `Maybe`, `ValidationErrors`, `DomainEventBusPublisher`/`DomainEventBusSubscriber`/`DomainEventBus`, `DomainEventBusContext`, `DomainEventHandler`, `IntegrationEvent`/`BaseIntegrationEvent`/`IntegrationEventHandler`/`IntegrationEventPublisher`, `BackgroundTask`/`BaseBackgroundTask`/`TaskScheduler`/`TaskHandler` |
+| **Infrastructure**                                     | `RegistryCommandBus`, `RegistryQueryBus`, `TransactionalCommandBus`, `DomainEventCoordinatorCommandBus`, `DeferredDomainEventBus`, `DomainEventPublishingRepository`, `CommandBusBuilder`, `QueryBusBuilder`, `OutboxIntegrationEventPublisher`, `OutboxTaskScheduler`                                                                                                                                        |
+| **Testing** (`@vigilant-parakeet/ts-seedwork/testing`) | `InMemoryRepository`, `DeferredDomainEventBusSpy`, `InMemoryIntegrationEventPublisher`, `InMemoryTaskScheduler`, `InMemoryIntegrationEventOutboxRepository`, `InMemoryTaskOutboxRepository`                                                                                                                                                                                                                   |
 
 ## Built with
 
@@ -91,7 +91,7 @@ The skill reads the docs from the installed package, so they match the version t
 - **ESLint** 10 for linting
 - **Prettier** 3 for formatting
 - **Husky** + **commitlint** for pre-commit hooks
-- **semantic-release** for automated versioning and changelog
+- **release-please** for automated versioning and changelog
 
 ## Development
 
@@ -137,7 +137,7 @@ The documentation site is built with [VitePress](https://vitepress.dev). After i
 
 ## Contributing
 
-See [CONTRIBUTING.md](https://github.com/aseguragonzalez/ts-seedwork/blob/main/.github/CONTRIBUTING.md).
+See [CONTRIBUTING.md](https://github.com/vigilant-parakeet/ts-seedwork/blob/main/.github/CONTRIBUTING.md).
 
 ## References
 

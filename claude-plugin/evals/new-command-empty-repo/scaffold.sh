@@ -4,4 +4,4 @@ set -euo pipefail
 cat > package.json <<'JSON'
 { "name": "customers", "version": "0.0.0", "private": true, "type": "module" }
 JSON
-npm install --silent --no-audit --no-fund @aseguragonzalez/ts-seedwork >/dev/null
+npm install --silent --no-audit --no-fund @vigilant-parakeet/ts-seedwork >/dev/null

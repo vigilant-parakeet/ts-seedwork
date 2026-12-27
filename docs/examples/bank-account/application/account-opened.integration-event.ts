@@ -1,4 +1,4 @@
-import { BaseIntegrationEvent } from '@aseguragonzalez/ts-seedwork';
+import { BaseIntegrationEvent } from '@vigilant-parakeet/ts-seedwork';
 
 import { AccountOpened } from '../domain/events/account-opened.js';
 import { correlationContext } from './correlation-context.js';

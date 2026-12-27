@@ -1,4 +1,4 @@
-import { ValueObject } from '@aseguragonzalez/ts-seedwork';
+import { ValueObject } from '@vigilant-parakeet/ts-seedwork';
 
 import { InvalidBankAccountIdError } from './errors/invalid-bank-account-id.error.js';
 

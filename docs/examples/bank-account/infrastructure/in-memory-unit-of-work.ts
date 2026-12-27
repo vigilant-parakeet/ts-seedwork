@@ -1,6 +1,6 @@
 import { AsyncLocalStorage } from 'node:async_hooks';
 
-import { UnitOfWork } from '@aseguragonzalez/ts-seedwork';
+import { UnitOfWork } from '@vigilant-parakeet/ts-seedwork';
 
 type Session = { staged: Array<() => void> | null };
 

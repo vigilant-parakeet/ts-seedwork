@@ -1,4 +1,4 @@
-# @aseguragonzalez/ts-seedwork — Documentation
+# @vigilant-parakeet/ts-seedwork — Documentation
 
 This package provides DDD and hexagonal architecture building blocks for TypeScript/Node applications.
 
@@ -20,4 +20,4 @@ A full, self-contained example that exercises all building blocks:
 - [Domain layer](component-reference.md#domain-layer) — Entity, AggregateRoot, ValueObject, DomainEvent, Repository, UnitOfWork, Errors.
 - [Application layer](component-reference.md#application-layer) — Commands, Queries, Result, Maybe, Domain Events.
 - [Infrastructure layer](component-reference.md#infrastructure-layer) — Bus implementations, decorators, builders, outbox.
-- [Testing](component-reference.md#testing) — In-memory doubles from `@aseguragonzalez/ts-seedwork/testing`.
+- [Testing](component-reference.md#testing) — In-memory doubles from `@vigilant-parakeet/ts-seedwork/testing`.

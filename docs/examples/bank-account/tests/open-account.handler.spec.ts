@@ -4,7 +4,7 @@ import {
   DomainEventPublishingRepository,
   RegistryCommandBus,
   ValidationErrors,
-} from '@aseguragonzalez/ts-seedwork';
+} from '@vigilant-parakeet/ts-seedwork';
 
 import { OpenAccountCommand } from '../application/open-account/open-account.command.js';
 import { OpenAccountHandler } from '../application/open-account/open-account.handler.js';

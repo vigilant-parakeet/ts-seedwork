@@ -1,4 +1,4 @@
-import { CommandHandler } from '@aseguragonzalez/ts-seedwork';
+import { CommandHandler } from '@vigilant-parakeet/ts-seedwork';
 
 import { BankAccount } from '../../domain/bank-account.js';
 import { BankAccountRepository } from '../../domain/bank-account.repository.js';

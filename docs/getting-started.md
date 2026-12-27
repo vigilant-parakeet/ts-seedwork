@@ -1,11 +1,11 @@
 # Getting Started
 
-This guide walks through building a minimal bounded context with `@aseguragonzalez/ts-seedwork`. The running example is a bank account domain. For a complete, self-contained implementation exercising all building blocks, see [`examples/bank-account/`](examples/bank-account/).
+This guide walks through building a minimal bounded context with `@vigilant-parakeet/ts-seedwork`. The running example is a bank account domain. For a complete, self-contained implementation exercising all building blocks, see [`examples/bank-account/`](examples/bank-account/).
 
 ## 1. Install
 
 ```bash
-npm install @aseguragonzalez/ts-seedwork
+npm install @vigilant-parakeet/ts-seedwork
 ```
 
 Requires Node.js 22+ and TypeScript 6+.
@@ -15,7 +15,7 @@ Requires Node.js 22+ and TypeScript 6+.
 Value objects provide structural equality. Aggregate roots accumulate domain events and return a new instance on every state change — never mutate `this`.
 
 ```typescript
-import { AggregateRoot, BaseDomainEvent, TypedDomainEvent, ValueObject } from '@aseguragonzalez/ts-seedwork';
+import { AggregateRoot, BaseDomainEvent, TypedDomainEvent, ValueObject } from '@vigilant-parakeet/ts-seedwork';
 
 class AccountId extends ValueObject {
   constructor(public readonly value: string) {
@@ -63,7 +63,7 @@ class BankAccount extends AggregateRoot<AccountId> {
 Repository interfaces live in the domain layer. Implementations belong in infrastructure.
 
 ```typescript
-import { Repository } from '@aseguragonzalez/ts-seedwork';
+import { Repository } from '@vigilant-parakeet/ts-seedwork';
 
 interface BankAccountRepository extends Repository<AccountId, BankAccount> {}
 ```
@@ -73,7 +73,7 @@ interface BankAccountRepository extends Repository<AccountId, BankAccount> {}
 Commands express write intentions. The handler's job is orchestration only: load the aggregate, call the domain method, save the result. When a background task is part of the use case, the handler also schedules it; integration events are published only by domain event handlers.
 
 ```typescript
-import { Command, CommandHandler, ValidationErrorDetail, ValidationErrors } from '@aseguragonzalez/ts-seedwork';
+import { Command, CommandHandler, ValidationErrorDetail, ValidationErrors } from '@vigilant-parakeet/ts-seedwork';
 
 class OpenAccountCommand extends Command {
   constructor(
@@ -115,7 +115,7 @@ import {
   CommandBusBuilder,
   DeferredDomainEventBus,
   DomainEventPublishingRepository,
-} from '@aseguragonzalez/ts-seedwork';
+} from '@vigilant-parakeet/ts-seedwork';
 
 const domainEventBus = new DeferredDomainEventBus();
 const repository = new DomainEventPublishingRepository(new BankAccountRepositoryImpl(), domainEventBus);

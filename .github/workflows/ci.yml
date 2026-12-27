@@ -4,18 +4,13 @@ on:
   pull_request:
     types: [opened, synchronize, reopened, ready_for_review]
     branches: [main]
-  pull_request_review:
-    types: [submitted]
 
 permissions:
   contents: read
 
 jobs:
   quality:
-    # Re-runs on review approval, not just on PR open/push, so the audit step
-    # re-checks against the live advisory database close to merge time rather
-    # than only at whatever point the PR's CI last happened to run.
-    if: ${{ !github.event.pull_request.draft && (github.event_name == 'pull_request' || github.event.review.state == 'approved') }}
+    if: ${{ !github.event.pull_request.draft }}
     uses: ./.github/workflows/quality.yml
     permissions:
       contents: read
@@ -23,20 +18,14 @@ jobs:
       CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
 
   pr-title:
-    name: ${{ github.event.pull_request.draft && 'PR title (draft)' || 'PR title' }}
-    if: ${{ !github.event.pull_request.draft && (github.event_name == 'pull_request') }}
-    runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    if: ${{ !github.event.pull_request.draft }}
+    uses: vigilant-parakeet/.github/.github/workflows/pr-title.yml@v1
     permissions:
       pull-requests: read
-    steps:
-      - uses: amannn/action-semantic-pull-request@66e72920af32222769c386d81f89656ebcb6d6d5 # v6
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
   api-diff:
     name: ${{ github.event.pull_request.draft && 'API surface check (draft)' || 'API surface check' }}
-    if: ${{ !github.event.pull_request.draft && (github.event_name == 'pull_request') }}
+    if: ${{ !github.event.pull_request.draft }}
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     permissions:
@@ -85,7 +74,7 @@ jobs:
           HAS_FEAT=$(printf '%s\n' "$COMMITS" | grep -cE '^feat(\([^)]+\))?[!:]' || true)
 
           if [ "$HAS_BREAKING" -gt 0 ]; then
-            echo "API surface changed — BREAKING CHANGE commit found (semantic-release will bump major)."
+            echo "API surface changed — BREAKING CHANGE commit found (release-please will bump major)."
             exit 0
           fi
 
@@ -96,10 +85,21 @@ jobs:
           fi
 
           if [ "$HAS_FEAT" -gt 0 ]; then
-            echo "API surface changed — feat: commit found (semantic-release will bump minor)."
+            echo "API surface changed — feat: commit found (release-please will bump minor)."
             exit 0
           fi
 
           echo "API surface changed but no 'feat:' commit found."
           echo "Use 'feat: ...' for additions or 'feat!: ...' for breaking changes."
           exit 1
+
+  required:
+    name: Required checks
+    if: ${{ always() && !github.event.pull_request.draft }}
+    needs: [quality, pr-title, api-diff]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - run: jq -e 'all(.result == "success")' <<< "$NEEDS"
+        env:
+          NEEDS: ${{ toJSON(needs) }}

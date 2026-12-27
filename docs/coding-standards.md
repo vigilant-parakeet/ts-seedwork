@@ -12,7 +12,7 @@
 - No per-layer `index.ts` barrels: import from the file that defines the symbol. A barrel loads every module it
   re-exports, so an entry point (a Cloud Function, a worker) pays the startup memory and time of code it never
   uses. A package's public entry points are the exception — this library's `src/index.ts` and
-  `src/testing/index.ts` are what `@aseguragonzalez/ts-seedwork` and `/testing` export
+  `src/testing/index.ts` are what `@vigilant-parakeet/ts-seedwork` and `/testing` export
 
 ## Do / Don't Overview
 

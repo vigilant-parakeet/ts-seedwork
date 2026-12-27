@@ -3,8 +3,8 @@ import {
   DeferredDomainEventBus,
   DomainEventPublishingRepository,
   QueryBusBuilder,
-} from '@aseguragonzalez/ts-seedwork';
-import { InMemoryIntegrationEventPublisher, InMemoryTaskScheduler } from '@aseguragonzalez/ts-seedwork/testing';
+} from '@vigilant-parakeet/ts-seedwork';
+import { InMemoryIntegrationEventPublisher, InMemoryTaskScheduler } from '@vigilant-parakeet/ts-seedwork/testing';
 
 import { AccountOpenedDomainEventHandler } from './application/account-opened.domain-event-handler.js';
 import { DepositMoneyCommand } from './application/deposit-money/deposit-money.command.js';

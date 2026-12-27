@@ -1,4 +1,4 @@
-import { BaseDomainEvent } from '@aseguragonzalez/ts-seedwork';
+import { BaseDomainEvent } from '@vigilant-parakeet/ts-seedwork';
 
 import { Money } from '../money.js';
 

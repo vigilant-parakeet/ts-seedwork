@@ -1,4 +1,4 @@
-import { AggregateRoot, TypedDomainEvent } from '@aseguragonzalez/ts-seedwork';
+import { AggregateRoot, TypedDomainEvent } from '@vigilant-parakeet/ts-seedwork';
 
 import { BankAccountId } from './bank-account-id.js';
 import { InsufficientFundsError } from './errors/insufficient-funds.error.js';
