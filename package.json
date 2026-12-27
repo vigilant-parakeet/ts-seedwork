@@ -1,6 +1,6 @@
 {
   "name": "@vigilant-parakeet/ts-seedwork",
-  "version": "1.7.2",
+  "version": "1.8.0",
   "description": "Shared domain, application, and infrastructure building blocks (DDD seedwork).",
   "author": "Alfonso Segura",
   "license": "MIT",

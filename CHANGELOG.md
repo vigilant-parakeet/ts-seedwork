@@ -4,6 +4,18 @@
 
 * publish integration events only from domain event handlers and let tasks be scheduled where needed ([#223](https://github.com/aseguragonzalez/ts-seedwork/issues/223)) ([5929ac1](https://github.com/aseguragonzalez/ts-seedwork/commit/5929ac12cb1e7ee407e846a11dbdeb0d8c3c57b4))
 
+## [1.8.0](https://github.com/vigilant-parakeet/ts-seedwork/compare/v1.7.2...v1.8.0) (2026-12-27)
+
+
+### Features
+
+* publish as @vigilant-parakeet/ts-seedwork ([#2](https://github.com/vigilant-parakeet/ts-seedwork/issues/2)) ([a710288](https://github.com/vigilant-parakeet/ts-seedwork/commit/a710288bc505d1bd4110943e450675c5c8823b8b))
+
+
+### Bug Fixes
+
+* **deps-dev:** raise the vite override to 6.4.6 for GHSA-p4f5-76q4-ffq7 ([#228](https://github.com/vigilant-parakeet/ts-seedwork/issues/228)) ([3bfdb4d](https://github.com/vigilant-parakeet/ts-seedwork/commit/3bfdb4d0c1aa3f050f334369bbf8e2a877055194))
+
 ## [1.7.1](https://github.com/aseguragonzalez/ts-seedwork/compare/v1.7.0...v1.7.1) (2026-12-13)
 
 ### Bug Fixes
